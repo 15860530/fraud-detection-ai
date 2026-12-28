@@ -1,0 +1,1 @@
+{"snapshot_date": "2026-12-28", "counts": {"investment": {"rows": 45258, "unique_hosts": 31040, "invalid_rows": 6}, "blocked": {"rows": 113991, "unique_hosts": 105999, "invalid_rows": 10}}, "sources": [{"name": "165反詐騙諮詢專線_假投資（博弈）網站", "url": "https://data.gov.tw/dataset/160055"}, {"name": "165反詐騙諮詢專線_遭停止解析涉詐網站", "url": "https://data.gov.tw/dataset/176455"}]}
